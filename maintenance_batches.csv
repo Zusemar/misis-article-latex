@@ -1,0 +1,12 @@
+actual_peak_groups_per_node,single_candidates,max_simultaneous,layout_domain_pairs
+2,0,0,47466
+2,1,1,48600
+2,2,1,14580
+2,3,1,24300
+2,6,1,648
+3,0,0,139968
+3,1,1,114696
+3,2,1,87480
+3,3,1,60264
+3,3,2,58320
+3,6,2,9720
